@@ -5,6 +5,22 @@
   --font-24:24px;
   --font-12:12px;
 }
+h1{
+    font-weight: bold;
+}
+
+.custom-icon{
+    --slds-c-icon-color-background:var(--yellow);
+    --slds-c-icon-color-foreground:var(--dark-blue);
+    --slds-c-icon-color-foreground-default: var(--yellow);
+    transform: rotate(45deg);
+}
+.currency-app{
+    background:url(/sfsites/c/resource/currencyConverterAssets/currencyConverterAssets/currencyAppBackground.png);
+    background-size: cover;
+    background-repeat:repeat;
+    min-height: 100vh;
+}
 .container{
   display: flex;
   justify-content: center;
@@ -25,4 +41,13 @@
   padding: var(--font-12);
   font-size: var(--font-24);
   margin-top: var(--font-12);;
+}
+
+.baseLine{
+    align-items: baseline;
+}
+
+img{
+    display: block;
+    margin:auto;
 }
